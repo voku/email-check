@@ -1,6 +1,10 @@
 Changelog
 =========
 
+unreleased
+
+- the Composer dist archive no longer ships "infection.json5", "phpstan.neon.dist", "phpunit.xml.dist" and "renovate.json"
+
 3.2.0 (2026-04-23)
 
 - add additional example and typo domains for email validation
