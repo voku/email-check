@@ -16,6 +16,7 @@ $checks = [
     ['Lars@Mölleken.ORG', true],
     ['example@example.com', true],
     ['example@example.com', false, true, false, false],
+    ['0@example.com', true],
     ['lall', false],
     ['test@-tonline.de.de', false],
 ];

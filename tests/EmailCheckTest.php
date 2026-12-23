@@ -175,6 +175,15 @@ final class EmailCheckTest extends \PHPUnit\Framework\TestCase
         }
     }
 
+    public function testLocalPartOrDomainIsZero()
+    {
+        static::assertTrue(EmailCheck::isValid('0@example.com'));
+        static::assertTrue(EmailCheck::isValid('"0"@example.com'));
+        static::assertFalse(EmailCheck::isValid('foo@0'));
+        static::assertFalse(EmailCheck::isValid('@example.com'));
+        static::assertFalse(EmailCheck::isValid('foo@'));
+    }
+
     public function testIsDnsError()
     {
         if (!\function_exists('checkdnsrr')) {
