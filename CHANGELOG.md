@@ -1,8 +1,10 @@
 Changelog
 =========
 
-unreleased
+3.2.1 (2026-12-23)
 
+- accept "0" as the part before the "@", e.g. "0@example.com"
+- ignore MX records with an invalid priority or target when checking for null MX records
 - the Composer dist archive no longer ships "infection.json5", "phpstan.neon.dist", "phpunit.xml.dist" and "renovate.json"
 
 3.2.0 (2026-04-23)
