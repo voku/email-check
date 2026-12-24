@@ -363,6 +363,7 @@ final class EmailCheckTest extends \PHPUnit\Framework\TestCase
      *
      * @param $email
      */
+    #[\PHPUnit\Framework\Attributes\DataProvider('getValidEmails')]
     public function testValidEmails($email)
     {
         /** @noinspection StaticInvocationViaThisInspection */
@@ -391,7 +392,7 @@ final class EmailCheckTest extends \PHPUnit\Framework\TestCase
     /**
      * @return array
      */
-    public function getValidEmails(): array
+    public static function getValidEmails(): array
     {
         return [
             ['!#$%&`*+/=?^`{|}~@iana.org'],
@@ -439,6 +440,7 @@ final class EmailCheckTest extends \PHPUnit\Framework\TestCase
      *
      * @param $email
      */
+    #[\PHPUnit\Framework\Attributes\DataProvider('getInvalidEmails')]
     public function testInvalidEmails($email)
     {
         /** @noinspection StaticInvocationViaThisInspection */
@@ -448,7 +450,7 @@ final class EmailCheckTest extends \PHPUnit\Framework\TestCase
     /**
      * @return array
      */
-    public function getInvalidEmails(): array
+    public static function getInvalidEmails(): array
     {
         return [
             [''], // Address has no domain part
@@ -546,6 +548,7 @@ final class EmailCheckTest extends \PHPUnit\Framework\TestCase
      *
      * @param $email
      */
+    #[\PHPUnit\Framework\Attributes\DataProvider('getInvalidEmailsWithDnsCheck')]
     public function testInvalidEmailsWithDnsCheck($email)
     {
         /** @noinspection StaticInvocationViaThisInspection */
@@ -555,7 +558,7 @@ final class EmailCheckTest extends \PHPUnit\Framework\TestCase
     /**
      * @return array
      */
-    public function getInvalidEmailsWithDnsCheck()
+    public static function getInvalidEmailsWithDnsCheck()
     {
         return [
             ['example@dfsdfsdfdsfsdfsdf.co.uk'],
