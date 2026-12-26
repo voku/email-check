@@ -1,7 +1,7 @@
 Changelog
 =========
 
-Unreleased
+3.2.2 (2026-12-26)
 
 - `isValid()` no longer accepts an address with a line break at the end, e.g. "a@example.com\n". Use `trim()` first, if you read addresses line by line e.g. from a file
 
