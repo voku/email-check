@@ -256,6 +256,11 @@ class EmailCheck
         }
         unset($emailStringLength);
 
+        // "getMailParts()" drops a trailing line break, so it must be rejected before
+        if (\substr($email, -1) === "\n") {
+            return false;
+        }
+
         $parts = self::getMailParts($email);
         if ($parts === false) {
             return false;

@@ -1,6 +1,10 @@
 Changelog
 =========
 
+Unreleased
+
+- `isValid()` no longer accepts an address with a line break at the end, e.g. "a@example.com\n". Use `trim()` first, if you read addresses line by line e.g. from a file
+
 3.2.1 (2026-12-23)
 
 - accept "0" as the part before the "@", e.g. "0@example.com"
