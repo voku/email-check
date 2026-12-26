@@ -7818,7 +7818,6 @@ return [
     'xl.cx',
     'xlgaokao.com',
     'xloveme.top',
-    'xmail.com',
     'xmailer.be',
     'xmailtm.com',
     'xmaily.com',
